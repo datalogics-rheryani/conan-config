@@ -4,7 +4,8 @@ include(boost_excludes)
 [options]
 boost/*:without_math=True
 boost/*:debug_level=2
-boost/*:extra_b2_flags='cxxstd=20 -d+2 -q cxxflags="-maix64"'
+# AIX headers don't declare recvmmsg/sendmmsg, which Boost.Asio >= 1.93 calls; build Boost.Log without Asio
+boost/*:extra_b2_flags='cxxstd=20 -d+2 -q cxxflags="-maix64" define=BOOST_LOG_WITHOUT_ASIO'
 adobe_pdf_library/*:with_dli=False
 [buildenv]
 boost/*:CXXFLAGS="-fexceptions -pthread -mcpu=power8 -maix64 -mvsx -mcmodel=large -std=c++20"
