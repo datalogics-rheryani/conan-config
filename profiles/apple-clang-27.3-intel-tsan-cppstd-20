@@ -1,0 +1,2 @@
+include(apple-clang-27.3-intel-cppstd-20)
+include(sanitizer-thread)
