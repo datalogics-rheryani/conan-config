@@ -1,0 +1,2 @@
+include(apple-clang-27.3-catalyst)
+include(cppstd-20)

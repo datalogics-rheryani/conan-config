@@ -1,0 +1,17 @@
+include(macos-12.0)
+include(options-libtiff)
+include(boost-options)
+
+[settings]
+os.sdk=macosx
+os.sdk_version=27.3
+os.subsystem=None
+compiler=apple-clang
+compiler.version=27.3
+compiler.libcxx=libc++
+build_type=Release
+doxygen/*:compiler.cppstd=20
+
+[conf]
+# this is really for cross ICU builds that require GNU make
+icu/*:tools.gnu:make_program=/usr/bin/gnumake

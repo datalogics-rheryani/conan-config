@@ -1,0 +1,10 @@
+include(ios-27.3)
+include(arch-armv8)
+include(options-libtiff)
+include(boost-options)
+
+[settings]
+compiler=apple-clang
+compiler.version=27.3
+compiler.libcxx=libc++
+build_type=Release

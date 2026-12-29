@@ -1,0 +1,11 @@
+include(macos-15.0-catalyst)
+include(arch-armv8)
+include(options-libtiff)
+include(boost-options)
+
+[settings]
+os.sdk_version=27.3
+compiler=apple-clang
+compiler.version=27.3
+compiler.libcxx=libc++
+build_type=Release
