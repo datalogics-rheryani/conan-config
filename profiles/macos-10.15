@@ -3,3 +3,5 @@ os=Macos
 os.version=10.15
 [buildenv]
 MACOSX_DEPLOYMENT_TARGET=10.15
+# Select the SDK explicitly, so the compiler and linker don't search /usr/local
+SDKROOT=macosx
