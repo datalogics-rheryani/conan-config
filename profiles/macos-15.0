@@ -1,3 +1,6 @@
 [settings]
 os=Macos
 os.version=15.0
+[buildenv]
+# Select the SDK explicitly, so the compiler and linker don't search /usr/local
+SDKROOT=macosx
