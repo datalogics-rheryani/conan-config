@@ -2,6 +2,7 @@ include(icu-options)
 include(doxygen-options)
 include(opencv-options)
 include(leptonica-options)
+include(options-libtiff)
 [options]
 # The boost recipe sets this to 0, which passes -d0 to b2, hiding not only the
 # compilation commands, but the errors they cause.

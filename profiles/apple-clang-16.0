@@ -1,5 +1,4 @@
 include(macos-12.0)
-include(options-libtiff)
 include(boost-options)
 
 [settings]
