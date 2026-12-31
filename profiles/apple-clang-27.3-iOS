@@ -1,6 +1,5 @@
 include(ios-27.3)
 include(arch-armv8)
-include(options-libtiff)
 include(boost-options)
 
 [settings]
