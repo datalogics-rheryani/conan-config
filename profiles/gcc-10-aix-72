@@ -1,5 +1,4 @@
 include(boost-options)
-include(options-libtiff)
 [settings]
 os=AIX
 os.version=7.2
