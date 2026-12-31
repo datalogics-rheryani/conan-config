@@ -8,8 +8,6 @@ compiler.version=10.3
 compiler.threads=posix
 compiler.exception=None
 compiler.libcxx=libstdc++
-compiler.threads=posix
-compiler.exception=None
 build_type=Release
 
 [conf]
